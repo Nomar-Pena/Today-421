@@ -1,0 +1,7 @@
+$begin 'ValidationCache'
+	$begin 'OneValidationResult'
+		Variation='arm=\'26.603719499999997mm\' clearance=\'42.909224999999999mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\' spancing=\'57.212299999999999mm\''
+		Status=true
+		FileName='VI45E9290561796276456112.tmp'
+	$end 'OneValidationResult'
+$end 'ValidationCache'
